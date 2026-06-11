@@ -1,0 +1,11 @@
+# CrowdHuman 数据集配置
+path: "D:/env1/crowdhuman"  # 数据集根目录
+
+# 👇 标准 YOLO 结构：images/ 目录下放图片，labels/ 目录下放标签
+train: images/train
+val: images/val
+
+# 类别信息
+nc: 1
+names:
+  0: person

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+runs/
+datasets/
+crowdhuman/
+*.zip
+*.rar
+*.7z
+*.log
+.idea/
+.vscode/
